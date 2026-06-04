@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- Animated Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,40:0d1b2a,75:1b263b,100:415a77&height=220&section=header&text=Abhishek%20Bidare&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=Autonomous%20Systems%20%7C%20Edge%20AI%20%7C%20Physics-Informed%20ML%20%7C%20Full-Stack&descAlignY=58&descSize=16&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,35:4facfe,70:38bdf8,100:0ea5e9&height=220&section=header&text=Abhishek%20Bidare&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=Autonomous%20Systems%20%7C%20Edge%20AI%20%7C%20Physics-Informed%20ML%20%7C%20Full-Stack&descAlignY=58&descSize=16&animation=fadeIn"/>
 
 <!-- Typing Animation -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=64B5F6&center=true&vCenter=true&width=800&lines=GPS-Denied+UAV+Autonomy+for+ISRO+I-RoC-U+2026+%F0%9F%9A%80;Physics-Informed+AI+for+PEM+Hydrogen+Electrolyzers+%E2%9A%97%EF%B8%8F;Offline+Edge+AI+on+ARM+%E2%80%94+Zero+Cloud+Dependency+%F0%9F%A4%96;IEEE+Co-Author+%7C+ISRO+I-RoC-U+Elimination+Round+%F0%9F%8F%86;GSSoC+2026+Contributor+%7C+NeoNexus+Hackathon+Champion+%F0%9F%A5%87" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=64B5F6&center=true&vCenter=true&width=900&lines=Offline+Edge+AI+on+ARM+%7C+Zero+Cloud+Dependency;VISURA+%E2%80%94+Edge-Native+Visual+AI+for+Rural+Diagnostics;GPS-Denied+UAV+Autonomy+for+ISRO+I-RoC-U+2026;IEEE+Co-Author+%7C+Computer+Vision+%7C+Edge+AI;GSSoC+2026+Contributor+%7C+NeoNexus+Hackathon+Champion" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -14,7 +14,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhishekbidare/)
 [![Gmail](https://img.shields.io/badge/Gmail-abhishekbidare2003@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhishekbidare2003@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-abhishekbidare03-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhishekbidare03)
-[![Profile Views](https://komarev.com/ghpvc/?username=abhishekbidare03&style=for-the-badge&color=1565C0&label=PROFILE+VIEWS)](https://github.com/abhishekbidare03)
 
 </div>
 
@@ -27,11 +26,11 @@
   "name":           "Abhishek Veerabhadra Bidare",
   "role":           "Research Engineer · Edge AI · Autonomous Systems",
   "degree":         "B.E. Computer Science — SGBIT, Belagavi (2023–2027)",
-  "base":           "Belagavi, Karnataka, India",
-  "focus":          ["GPS-Denied UAV Autonomy", "Physics-Informed Generative AI", "Safety-Critical Edge AI"],
+  "base":           "Karnataka, India",
+  "focus":           ["Autonomous Systems","Edge AI","Computer Vision"],
   "isro_iroc_u":    { "round": "Elimination", "platform": "ASCEND Micro-UAV", "year": 2026 },
   "ieee_papers":    2,
-  "hackathon":      { "rank": 1, "teams": 189, "prize": "₹25,000 — NeoNexus 36.0" },
+  "hackathon":      { "rank": 1, "teams": 189, "prize": "NeoNexus 36.0" },
   "open_source":    "GSSoC 2026 — AI/Agents & Open Source Tracks",
   "cgpa":           "8.5 / 10",
   "email":          "abhishekbidare2003@gmail.com"
@@ -40,13 +39,14 @@
 
 ```bash
 $ ./status --now
-  ● Building   →  ASCEND autonomous UAV for ISRO I-RoC-U 2026 Elimination Round
-  ● Researching→  Diffusion-based multi-physics emulation for PEM hydrogen electrolyzers
-  ● Deploying  →  Fully offline INT4 SLM diagnostics on Raspberry Pi 4 (air-gapped OT)
-  ● Open to    →  Research collaborations in autonomous systems, edge AI & generative modeling
+  ● Building   →  ASCEND: GPS-Denied UAV Autonomy for ISRO I-RoC-U 2026
+  ● Developing →  VISURA: Edge-Native Visual AI System for Rural Healthcare
+  ● Deploying  →  On-Device INT4 SLMs for Offline Industrial Diagnostics
+  ● Open to    →  Research Collaborations in Autonomous Systems, Edge AI & Computer Vision
 ```
 
-> I'm **Abhishek** — an undergraduate engineer at the intersection of autonomous aerial systems, physics-informed generative modeling, and safety-critical edge AI. My work is driven by **reproducible, constraint-aware, and safety-first engineering** — from ISRO-grade UAV navigation to fully offline AI on ARM hardware.
+> I'm **Abhishek**, an undergraduate engineer focused on building intelligent systems that operate beyond the cloud. My current work includes ASCEND, a GPS-denied autonomous UAV platform for ISRO I-RoC-U, offline small language models for industrial diagnostics on air-gapped edge devices, and VISURA, an edge-native visual AI system for rural diagnostics. I enjoy solving problems where autonomy, efficiency, and real-world deployment matter as much as model performance.
+
 
 ---
 
@@ -71,7 +71,6 @@ $ ./status --now
 <div align="center">
 
 ### 🛸 ASCEND — Autonomous Surveyor for Contested & Extraterrestrial Navigation Domains
-*Jetson Orin Nano · Pixhawk 6C · Intel RealSense D415 · LDrobot D500 LiDAR · MTF-01 Optical Flow*
 
 > GPS-denied autonomous Micro-UAV fusing a custom **Visual-Inertial Odometry pipeline** for real-time 6-DOF pose estimation — zero GPS or external localisation infrastructure. Cleared **ISRO I-RoC-U Qualification Round**, now advancing to Elimination.
 
@@ -81,22 +80,20 @@ $ ./status --now
 - 🔌 **Orientation-independent docking** and charging base station
 
 ---
-
-### ⚗️ GMNE — Generative Multi-Physics Neural Emulator for PEM Hydrogen Electrolyzers
-*PyTorch · Physics-Informed Neural Networks · Thermodynamic Constraints*
-
-> Co-authored IEEE research on a physics-informed AI emulator trained on a custom **3,500-record dataset**, achieving stack voltage emulation at **R² = 94.04%** (error < 1.5%) with CPU inference under **100 ms** — a **>10,000× speedup** over conventional CFD.
-
-**Impact:** Enables accessible, real-time PEM design-space exploration for resource-constrained research groups — published at IEEE IES Generative AI Challenge.
-
----
-
 ### 🔒 Offline Industrial SLM — Edge-Native Diagnostic AI for Air-Gapped Facilities
 *llama.cpp · INT4 Phi-3 Mini · ChromaDB · Raspberry Pi 4*
 
 > Fully offline **4-stage diagnostic pipeline** on Raspberry Pi 4 (4 GB): INT4-quantized Phi-3 Mini + local ChromaDB RAG indexed from **432 pages of OEM manuals** — zero cloud dependency, deployable in air-gapped OT environments.
 
 **Safety Gate:** Entropy-based uncertainty gate (τ=0.45) → **88.0% true-positive rate** on adversarial prompts, 6.0% FPR on normal queries — prevents hallucinated repair instructions in safety-critical environments.
+
+---
+### ⚗️ GMNE — Generative Multi-Physics Neural Emulator for PEM Hydrogen Electrolyzers
+*PyTorch · Physics-Informed Neural Networks · Thermodynamic Constraints*
+
+> Co-authored IEEE research on a physics-informed AI emulator trained on a custom **3,500-record dataset**, achieving stack voltage emulation at **R² = 94.04%** (error < 1.5%) with CPU inference under **100 ms** — a **>10,000× speedup** over conventional CFD.
+
+**Impact:** Enables accessible, real-time PEM design-space exploration for resource-constrained research groups — published at IEEE IES Generative AI Challenge.
 
 ---
 
