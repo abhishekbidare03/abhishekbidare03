@@ -155,28 +155,6 @@ $ ./status --now
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=abhishekbidare03&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=64B5F6&icon_color=64B5F6&text_color=c9d1d9"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishekbidare03&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=64B5F6&text_color=c9d1d9"/>
-
-</div>
-
-<div align="center">
-
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=abhishekbidare03&theme=tokyonight&hide_border=true&background=0d1117&stroke=64B5F6&ring=64B5F6&fire=FF6B35&currStreakLabel=64B5F6"/>
-
-</div>
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=abhishekbidare03&theme=tokyo-night&bg_color=0d1117&color=64B5F6&line=64B5F6&point=ffffff&area=true&hide_border=true"/>
-
-</div>
-
----
 
 ## 📜 Certifications
 
