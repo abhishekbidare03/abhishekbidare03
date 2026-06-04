@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,35:4facfe,70:38bdf8,100:0ea5e9&height=220&section=header&text=Abhishek%20Bidare&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=Autonomous%20Systems%20%7C%20Edge%20AI%20%7C%20Physics-Informed%20ML%20%7C%20Full-Stack&descAlignY=58&descSize=16&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7dd3fc,25:38bdf8,60:0ea5e9,100:0284c7&height=220&section=header&text=Abhishek%20Bidare&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=Autonomous%20Systems%20%7C%20Edge%20AI%20%7C%20Physics-Informed%20ML%20%7C%20Full-Stack&descAlignY=58&descSize=16&animation=fadeIn"/>
 
 <!-- Typing Animation -->
 <a href="https://git.io/typing-svg">
