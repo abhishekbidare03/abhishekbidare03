@@ -19,7 +19,7 @@
 
 ---
 
-## 🧠 About Me
+## About Me
 
 ```json
 {
@@ -50,37 +50,37 @@ $ ./status --now
 
 ---
 
-## 🏆 Highlights
+## Highlights
 
 <div align="center">
 
-| 🥇 Achievement | 📋 Details |
+|  Achievement | 📋 Details |
 |---|---|
-| 🛸 **ISRO I-RoC-U 2026** | Selected for Elimination Round — ASCEND autonomous UAV platform |
-| 📄 **IEEE IES GenAI Challenge** | Co-authored 2 research manuscripts on physics-informed emulation & edge AI |
-| 🥇 **NeoNexus 36.0 Hackathon** | 1st Prize (₹25,000) among 189 competing teams — Smart Accident-Alert System |
-| 🌟 **GSSoC 2026** | Accepted Contributor — AI/Agents & Open Source Tracks |
-| 🏅 **Brain Blitz — SGBIT** | 1st Place, Samveekshana Fest Competitive Programming |
+|  **ISRO I-RoC-U 2026** | Selected for Elimination Round — ASCEND autonomous UAV platform |
+|  **IEEE IES GenAI Challenge** | Co-authored 2 research manuscripts on physics-informed emulation & edge AI |
+|  **NeoNexus 36.0 Hackathon** | 1st Prize (₹25,000) among 189 competing teams — Smart Accident-Alert System |
+|  **GSSoC 2026** | Accepted Contributor — AI/Agents & Open Source Tracks |
+|  **Brain Blitz — SGBIT** | 1st Place, Samveekshana Fest Competitive Programming |
 
 </div>
 
 ---
 
-## 🚀 Flagship Research Projects
+## Flagship Research Projects
 
 <div align="center">
 
-### 🛸 ASCEND — Autonomous Surveyor for Contested & Extraterrestrial Navigation Domains
+### ASCEND — Autonomous Surveyor for Contested & Extraterrestrial Navigation Domains
 
 > GPS-denied autonomous Micro-UAV fusing a custom **Visual-Inertial Odometry pipeline** for real-time 6-DOF pose estimation — zero GPS or external localisation infrastructure. Cleared **ISRO I-RoC-U Qualification Round**, now advancing to Elimination.
 
 **Key Technical Stack:**
-- 🔭 **Two-stage vision system** — PaliGemma 3B VLM for semantic arena segmentation + SuperPoint/LightGlue for cross-resolution (128×128 LR → HD) target localisation
-- 🔧 **PX4 Autopilot + MAVLink** state machine for autonomous mission execution
-- 🔌 **Orientation-independent docking** and charging base station
+- **Two-stage vision system** — PaliGemma 3B VLM for semantic arena segmentation + SuperPoint/LightGlue for cross-resolution (128×128 LR → HD) target localisation
+- **PX4 Autopilot + MAVLink** state machine for autonomous mission execution
+- **Orientation-independent docking** and charging base station
 
 ---
-### 🔒 Offline Industrial SLM — Edge-Native Diagnostic AI for Air-Gapped Facilities
+### Offline Industrial SLM — Edge-Native Diagnostic AI for Air-Gapped Facilities
 *llama.cpp · INT4 Phi-3 Mini · ChromaDB · Raspberry Pi 4*
 
 > Fully offline **4-stage diagnostic pipeline** on Raspberry Pi 4 (4 GB): INT4-quantized Phi-3 Mini + local ChromaDB RAG indexed from **432 pages of OEM manuals** — zero cloud dependency, deployable in air-gapped OT environments.
@@ -88,7 +88,7 @@ $ ./status --now
 **Safety Gate:** Entropy-based uncertainty gate (τ=0.45) → **88.0% true-positive rate** on adversarial prompts, 6.0% FPR on normal queries — prevents hallucinated repair instructions in safety-critical environments.
 
 ---
-### ⚗️ GMNE — Generative Multi-Physics Neural Emulator for PEM Hydrogen Electrolyzers
+### GMNE — Generative Multi-Physics Neural Emulator for PEM Hydrogen Electrolyzers
 *PyTorch · Physics-Informed Neural Networks · Thermodynamic Constraints*
 
 > Co-authored IEEE research on a physics-informed AI emulator trained on a custom **3,500-record dataset**, achieving stack voltage emulation at **R² = 94.04%** (error < 1.5%) with CPU inference under **100 ms** — a **>10,000× speedup** over conventional CFD.
@@ -97,7 +97,7 @@ $ ./status --now
 
 ---
 
-### 🏥 VISURA — Edge-Native Visual AI for Offline Rural Diagnostics
+### VISURA — Edge-Native Visual AI for Offline Rural Diagnostics
 *MobileVLM FP16 · FAISS · Raspberry Pi 4 · WHO-Verified RAG*
 
 > Zero-connectivity edge AI diagnostic system with **tri-modal inference** (text, voice, image) using locally hosted MobileVLM + FAISS RAG — deterministic safety gate ensures only WHO-verified treatment protocols are delivered, routing uncertain cases to manual consultation.
@@ -106,11 +106,11 @@ $ ./status --now
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <div align="center">
 
-**🤖 AI / ML / Research**
+**AI / ML / Research**
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
@@ -119,7 +119,7 @@ $ ./status --now
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
-**🚁 Robotics / Edge / Embedded**
+**Robotics / Edge / Embedded**
 
 ![NVIDIA Jetson](https://img.shields.io/badge/NVIDIA_Jetson-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
@@ -128,7 +128,7 @@ $ ./status --now
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-**💻 Languages & Web**
+**Languages & Web**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -141,7 +141,7 @@ $ ./status --now
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 
-**🗄️ Infra / Databases / MLOps**
+**Infra / Databases / MLOps**
 
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B35?style=for-the-badge&logo=database&logoColor=white)
 ![FAISS](https://img.shields.io/badge/FAISS-0057B7?style=for-the-badge&logo=meta&logoColor=white)
@@ -153,11 +153,11 @@ $ ./status --now
 ---
 
 
-## 📜 Certifications
+## Certifications
 
 <div align="center">
 
-| 🎓 Certificate | 🏛️ Issuer |
+| Certificate | Issuer |
 |---|---|
 | Data Science & AI Masters 2025 | Udemy — Dr. Satyajit Pattnaik |
 | Data Science Certification | Code with Harry |
@@ -168,11 +168,11 @@ $ ./status --now
 
 ---
 
-## 🌱 Beyond the Code
+##  Beyond the Code
 
-- 🪖 **NCC Captain** — led all-level training and events, building leadership and discipline
-- 🏀 **College Basketball** — represented school and college basketball teams
-- 🎭 **Dance Competitions** — expressing creativity beyond the terminal
+-  **NCC Captain** — led all-level training and events, building leadership and discipline
+-  **College Basketball** — represented school and college basketball teams
+-  **Dance Competitions** — expressing creativity beyond the terminal
 
 ---
 
@@ -183,6 +183,6 @@ $ ./status --now
 
 *"Safety-first engineering — from ISRO orbit to the edge of a Raspberry Pi."*
 
-**📬 Reach me:** [abhishekbidare2003@gmail.com](mailto:abhishekbidare2003@gmail.com) · [LinkedIn](https://www.linkedin.com/in/abhishekbidare/) · [GitHub](https://github.com/abhishekbidare03)
+** Reach me:** [abhishekbidare2003@gmail.com](mailto:abhishekbidare2003@gmail.com) · [LinkedIn](https://www.linkedin.com/in/abhishekbidare/) · [GitHub](https://github.com/abhishekbidare03)
 
 </div>
