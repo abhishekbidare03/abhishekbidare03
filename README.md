@@ -179,7 +179,7 @@ $ ./status --now
 <div align="center">
 
 <!-- Footer wave -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:415a77,50:1b263b,100:0a0a0a&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7dd3fc,25:38bdf8,60:0ea5e9,100:0284c7&height=120&section=footer"/>
 
 *"Safety-first engineering — from ISRO orbit to the edge of a Raspberry Pi."*
 
