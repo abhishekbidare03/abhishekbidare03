@@ -183,6 +183,9 @@ $ ./status --now
 
 *"Safety-first engineering — from ISRO orbit to the edge of a Raspberry Pi."*
 
-** Reach me:** [abhishekbidare2003@gmail.com](mailto:abhishekbidare2003@gmail.com) · [LinkedIn](https://www.linkedin.com/in/abhishekbidare/) · [GitHub](https://github.com/abhishekbidare03)
+** Reach me:**
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhishekbidare2003@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhishekbidare/)
+[![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhishekbidare03)
 
 </div>
