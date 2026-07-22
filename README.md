@@ -1,17 +1,18 @@
 <div align="center">
 
-<!-- Animated Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7dd3fc,25:38bdf8,60:0ea5e9,100:0284c7&height=220&section=header&text=Abhishek%20Bidare&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=Autonomous%20Systems%20%7C%20Edge%20AI%20%7C%20Physics-Informed%20ML%20%7C%20Full-Stack&descAlignY=58&descSize=16&animation=fadeIn"/>
+<!-- Header Banner -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7dd3fc,25:38bdf8,60:0ea5e9,100:0284c7&height=220&section=header&text=Abhishek%20Bidare&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=Edge%20AI%20Research%20%7C%20Offline-First%20Systems%20%7C%20Computer%20Vision%20%7C%20Full-Stack%20Engineering&descAlignY=58&descSize=15&animation=fadeIn"/>
 
 <!-- Typing Animation -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=64B5F6&center=true&vCenter=true&width=900&lines=Offline+Edge+AI+on+ARM+%7C+Zero+Cloud+Dependency;VISURA+%E2%80%94+Edge-Native+Visual+AI+for+Rural+Diagnostics;GPS-Denied+UAV+Autonomy+for+ISRO+I-RoC-U+2026;IEEE+Co-Author+%7C+Computer+Vision+%7C+Edge+AI;GSSoC+2026+Contributor+%7C+NeoNexus+Hackathon+Champion" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=64B5F6&center=true&vCenter=true&width=900&lines=Offline+Edge+AI+on+ARM+%7C+Zero+Cloud+Dependency;VISURA+%E2%80%94+Edge-Native+Visual+AI+for+Rural+Diagnostics;Veraface+%E2%80%94+Offline+Biometric+Security+for+Zero-Network+Zones;IEEE+Co-Author+%7C+Computer+Vision+%7C+Edge+AI;GSSoC+2026+Contributor+%7C+NeoNexus+Hackathon+Champion" alt="Typing SVG" />
 </a>
 
 <br/>
 
 <!-- Social Badges -->
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhishekbidare/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-abhishek--black.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://abhishek-black.vercel.app/)
 [![Gmail](https://img.shields.io/badge/Gmail-abhishekbidare2003@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhishekbidare2003@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-abhishekbidare03-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhishekbidare03)
 
@@ -23,30 +24,21 @@
 
 ```json
 {
-  "name":           "Abhishek Veerabhadra Bidare",
-  "role":           "Research Engineer · Edge AI · Autonomous Systems",
-  "degree":         "B.E. Computer Science — SGBIT, Belagavi (2023–2027)",
-  "base":           "Karnataka, India",
-  "focus":           ["Autonomous Systems","Edge AI","Computer Vision"],
-  "isro_iroc_u":    { "round": "Elimination", "platform": "ASCEND Micro-UAV", "year": 2026 },
-  "ieee_papers":    2,
-  "hackathon":      { "rank": 1, "teams": 189, "prize": "NeoNexus 36.0" },
-  "open_source":    "GSSoC 2026 — AI/Agents & Open Source Tracks",
-  "cgpa":           "8.5 / 10",
-  "email":          "abhishekbidare2003@gmail.com"
+  "name":        "Abhishek Veerabhadra Bidare",
+  "role":        "Research Engineer · Edge AI · Computer Vision",
+  "degree":      "B.E. Computer Science — SGBIT, Belagavi (2023–2027)",
+  "cgpa":        "8.5 / 10",
+  "base":        "Karnataka, India",
+  "focus":       ["Edge AI", "Offline-First Systems", "Computer Vision"],
+  "isro_iroc_u": { "status": "Finalist", "platform": "ASCEND Micro-UAV", "year": 2026 },
+  "ieee_papers": 2,
+  "hackathon":   { "rank": 1, "teams": 189, "prize": "NeoNexus 36.0" },
+  "open_source": "GSSoC 2026 — AI/Agents & Open Source Track",
+  "email":       "abhishekbidare2003@gmail.com"
 }
 ```
 
-```bash
-$ ./status --now
-  ● Building   →  ASCEND: GPS-Denied UAV Autonomy for ISRO I-RoC-U 2026
-  ● Developing →  VISURA: Edge-Native Visual AI System for Rural Healthcare
-  ● Deploying  →  On-Device INT4 SLMs for Offline Industrial Diagnostics
-  ● Open to    →  Research Collaborations in Autonomous Systems, Edge AI & Computer Vision
-```
-
-> I'm **Abhishek**, an undergraduate engineer focused on building intelligent systems that operate beyond the cloud. My current work includes ASCEND, a GPS-denied autonomous UAV platform for ISRO I-RoC-U, offline small language models for industrial diagnostics on air-gapped edge devices, and VISURA, an edge-native visual AI system for rural diagnostics. I enjoy solving problems where autonomy, efficiency, and real-world deployment matter as much as model performance.
-
+> I build AI systems designed to work where the cloud doesn't reach — offline-first diagnostics for industrial and healthcare settings, and lightweight computer vision for zero-connectivity deployment. My focus is deploying real models on real constrained hardware, not just benchmarking them in a notebook.
 
 ---
 
@@ -54,55 +46,53 @@ $ ./status --now
 
 <div align="center">
 
-|  Achievement | 📋 Details |
+| 🏅 Achievement | Detail |
 |---|---|
-|  **ISRO I-RoC-U 2026** | Selected for Elimination Round — ASCEND autonomous UAV platform |
-|  **IEEE IES GenAI Challenge** | Co-authored 2 research manuscripts on physics-informed emulation & edge AI |
-|  **NeoNexus 36.0 Hackathon** | 1st Prize (₹25,000) among 189 competing teams — Smart Accident-Alert System |
-|  **GSSoC 2026** | Accepted Contributor — AI/Agents & Open Source Tracks |
-|  **Brain Blitz — SGBIT** | 1st Place, Samveekshana Fest Competitive Programming |
+| **ISRO I-RoC-U 2026** | Finalist — ASCEND, a GPS-denied autonomous UAV platform |
+| **IEEE IES GenAI Challenge** | Co-authored 2 research manuscripts on edge AI and applied ML |
+| **NeoNexus 36.0 Hackathon** | 🥇 1st Prize (₹25,000) among 189 teams — Smart Accident-Alert System |
+| **GSSoC 2026** | Accepted Contributor — AI/Agents & Open Source Track |
+| **Brain Blitz, SGBIT** | 🥇 1st Place — Samveekshana Fest, Competitive Programming |
 
 </div>
 
 ---
 
-## Flagship Research Projects
+## Flagship Projects
 
-<div align="center">
+### 🏭 Offline Industrial SLM
+**Diagnoses machinery faults with zero cloud connectivity — even air-gapped.**
+`llama.cpp` · `INT4 Phi-3 Mini` · `ChromaDB` · `Raspberry Pi 4`
 
-### ASCEND — Autonomous Surveyor for Contested & Extraterrestrial Navigation Domains
+A fully offline, 4-stage diagnostic pipeline running on a 4GB Raspberry Pi: an INT4-quantized Phi-3 Mini paired with a local ChromaDB RAG index built from 432 pages of OEM manuals.
 
-> GPS-denied autonomous Micro-UAV fusing a custom **Visual-Inertial Odometry pipeline** for real-time 6-DOF pose estimation — zero GPS or external localisation infrastructure. Cleared **ISRO I-RoC-U Qualification Round**, now advancing to Elimination.
-
-**Key Technical Stack:**
-- **Two-stage vision system** — PaliGemma 3B VLM for semantic arena segmentation + SuperPoint/LightGlue for cross-resolution (128×128 LR → HD) target localisation
-- **PX4 Autopilot + MAVLink** state machine for autonomous mission execution
-- **Orientation-independent docking** and charging base station
-
----
-### Offline Industrial SLM — Edge-Native Diagnostic AI for Air-Gapped Facilities
-*llama.cpp · INT4 Phi-3 Mini · ChromaDB · Raspberry Pi 4*
-
-> Fully offline **4-stage diagnostic pipeline** on Raspberry Pi 4 (4 GB): INT4-quantized Phi-3 Mini + local ChromaDB RAG indexed from **432 pages of OEM manuals** — zero cloud dependency, deployable in air-gapped OT environments.
-
-**Safety Gate:** Entropy-based uncertainty gate (τ=0.45) → **88.0% true-positive rate** on adversarial prompts, 6.0% FPR on normal queries — prevents hallucinated repair instructions in safety-critical environments.
-
----
-### GMNE — Generative Multi-Physics Neural Emulator for PEM Hydrogen Electrolyzers
-*PyTorch · Physics-Informed Neural Networks · Thermodynamic Constraints*
-
-> Co-authored IEEE research on a physics-informed AI emulator trained on a custom **3,500-record dataset**, achieving stack voltage emulation at **R² = 94.04%** (error < 1.5%) with CPU inference under **100 ms** — a **>10,000× speedup** over conventional CFD.
-
-**Impact:** Enables accessible, real-time PEM design-space exploration for resource-constrained research groups — published at IEEE IES Generative AI Challenge.
+- **Entropy-based safety gate** (τ = 0.45) — 88.0% true-positive rate on adversarial prompts, 6.0% false-positive rate on normal queries, preventing hallucinated repair instructions in safety-critical environments
+- Zero cloud dependency — deployable in fully air-gapped OT environments
+- First-author paper, **IEEE IRAI 2026**
 
 ---
 
-### VISURA — Edge-Native Visual AI for Offline Rural Diagnostics
-*MobileVLM FP16 · FAISS · Raspberry Pi 4 · WHO-Verified RAG*
+### 🩺 VISURA
+**Brings verified medical guidance to zero-connectivity clinics.**
+`MobileVLM (FP16)` · `FAISS` · `Raspberry Pi 4` · `React Native` · `WHO-Verified RAG`
 
-> Zero-connectivity edge AI diagnostic system with **tri-modal inference** (text, voice, image) using locally hosted MobileVLM + FAISS RAG — deterministic safety gate ensures only WHO-verified treatment protocols are delivered, routing uncertain cases to manual consultation.
+A zero-connectivity clinical triage assistant with tri-modal input (text, voice, image), powered by a locally hosted MobileVLM + FAISS RAG pipeline.
 
-</div>
+- **Deterministic safety gate** — only WHO-verified protocols are surfaced; uncertain cases are routed to manual consultation, never guessed
+- Bilingual (English / Kannada) output for rural deployment
+- 100% on-device inference — no internet connection required
+
+---
+
+### 🔐 Veraface
+**A ~4MB security layer for places the internet doesn't reach.**
+`TFLite` · `React Native` · `Kotlin`
+
+An ultra-lightweight, fully offline facial recognition system with dual-layer liveness detection, built for zero-network field deployments.
+
+- **~4MB model footprint** — runs on hardware too constrained for typical face-recognition stacks
+- Dual-layer liveness detection resists spoofing attempts
+- Cross-platform via React Native, native performance via Kotlin
 
 ---
 
@@ -119,12 +109,9 @@ $ ./status --now
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
-**Robotics / Edge / Embedded**
+**Edge / Embedded**
 
-![NVIDIA Jetson](https://img.shields.io/badge/NVIDIA_Jetson-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
-![PX4](https://img.shields.io/badge/PX4_Autopilot-4A90D9?style=for-the-badge&logo=drone&logoColor=white)
-![RealSense](https://img.shields.io/badge/Intel_RealSense-0071C5?style=for-the-badge&logo=intel&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
@@ -141,7 +128,7 @@ $ ./status --now
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 
-**Infra / Databases / MLOps**
+**Infra / Data**
 
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B35?style=for-the-badge&logo=database&logoColor=white)
 ![FAISS](https://img.shields.io/badge/FAISS-0057B7?style=for-the-badge&logo=meta&logoColor=white)
@@ -152,7 +139,6 @@ $ ./status --now
 
 ---
 
-
 ## Certifications
 
 <div align="center">
@@ -161,29 +147,27 @@ $ ./status --now
 |---|---|
 | Data Science & AI Masters 2025 | Udemy — Dr. Satyajit Pattnaik |
 | Data Science Certification | Code with Harry |
-| Deloitte Australia Data Analytics Simulation | Forage |
+| Data Analytics Job Simulation | Deloitte Australia (via Forage) |
 | Google Developer Fest 2022 | Google Developers Group |
 
 </div>
 
 ---
 
-##  Beyond the Code
+## Beyond the Code
 
--  **NCC Captain** — led all-level training and events, building leadership and discipline
--  **College Basketball** — represented school and college basketball teams
--  **Dance Competitions** — expressing creativity beyond the terminal
+- 🎖️ **NCC Captain** — led training and events at the cadet level
+- 🏀 **Basketball** — represented school and college teams
+- 💃 **Dance competitions** — creativity outside the terminal
 
 ---
 
 <div align="center">
 
-<!-- Footer wave -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7dd3fc,25:38bdf8,60:0ea5e9,100:0284c7&height=120&section=footer"/>
 
-*"Safety-first engineering — from ISRO orbit to the edge of a Raspberry Pi."*
+*Safety-first engineering, built for the edge — where the cloud doesn't reach.*
 
-** Reach me:**
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhishekbidare2003@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhishekbidare/)
 [![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abhishekbidare03)
