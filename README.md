@@ -22,19 +22,9 @@
 
 ## About Me
 
-```json
-{
-  "name":        "Abhishek Veerabhadra Bidare",
-  "role":        "CSE Undergraduate · Edge AI & LLM Systems Researcher",
-  "education":   "B.E. Computer Science — SGBIT, Belagavi (2023–2027)",
-  "cgpa":        "8.5 / 10",
-  "base":        "Karnataka, India",
-  "focus":       ["Edge AI", "Offline-First Systems", "Agentic AI", "Autonomous Systems"],
-  "publication": "First-author paper, IEEE IRAI 2026 — INT4 Phi-3 Mini offline on Raspberry Pi",
-  "seeking":     ["Research Internships", "MS Abroad — Fall 2027 (Canada / Germany)"],
-  "email":       "abhishekbidare2003@gmail.com"
-}
-```
+<div align="center">
+  <img width="100%" src="https://cdn.jsdelivr.net/gh/abhishekbidare03/abhishekbidare03@main/about-me.svg" alt="About Abhishek Bidare — CSE undergrad, Edge AI & LLM systems researcher, IEEE IRAI 2026 first-author"/>
+</div>
 
 > I build AI systems designed to work where the cloud doesn't reach — offline, resource-constrained, and resilient to connectivity failure. My work centers on deploying real models on real constrained hardware (Raspberry Pi, Jetson, 4GB-VRAM machines), with entropy/confidence gating between model output and trusted action as a recurring design signature across projects.
 
