@@ -1,0 +1,157 @@
+<svg width="900" height="460" viewBox="0 0 900 460" xmlns="http://www.w3.org/2000/svg" font-family="'Fira Code', 'Consolas', 'Monaco', monospace">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7dd3fc"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="shimmer" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#7dd3fc" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="-1 0" to="2 0" dur="3s" repeatCount="indefinite"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="896" height="456" rx="18"/>
+    </clipPath>
+    <clipPath id="typeClip1">
+      <rect x="40" y="106" width="0" height="34">
+        <animate id="typeAnim" attributeName="width" from="0" to="410" dur="1s" begin="0.5s" fill="freeze" calcMode="linear"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <!-- Card background -->
+  <rect x="2" y="2" width="896" height="456" rx="18" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="2"/>
+
+  <!-- Subtle grid texture -->
+  <g clip-path="url(#cardClip)" opacity="0.35">
+    <rect x="0" y="0" width="900" height="460" fill="url(#grid)"/>
+  </g>
+
+  <!-- Floating particles -->
+  <g clip-path="url(#cardClip)">
+    <circle cx="740" cy="90" r="3" fill="#38bdf8" opacity="0.6">
+      <animate attributeName="cy" values="90;70;90" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;0.15;0.6" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="800" cy="160" r="2.5" fill="#7dd3fc" opacity="0.5">
+      <animate attributeName="cy" values="160;185;160" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.5;0.1;0.5" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="850" cy="250" r="4" fill="#0ea5e9" opacity="0.45">
+      <animate attributeName="cy" values="250;225;250" dur="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.45;0.1;0.45" dur="4.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="780" cy="330" r="2" fill="#7dd3fc" opacity="0.55">
+      <animate attributeName="cy" values="330;355;330" dur="3.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.55;0.15;0.55" dur="3.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="835" cy="400" r="3" fill="#38bdf8" opacity="0.4">
+      <animate attributeName="cy" values="400;378;400" dur="5.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;0.1;0.4" dur="5.2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Terminal top bar -->
+  <g clip-path="url(#cardClip)">
+    <rect x="2" y="2" width="896" height="38" fill="#111827"/>
+  </g>
+  <circle cx="26" cy="21" r="6" fill="#ff5f56"/>
+  <circle cx="46" cy="21" r="6" fill="#ffbd2e"/>
+  <circle cx="66" cy="21" r="6" fill="#27c93f"/>
+  <text x="450" y="26" text-anchor="middle" font-size="13" fill="#64748b">about_me.sh</text>
+
+  <!-- Prompt: whoami -->
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="0.2s" fill="freeze"/>
+    <text x="40" y="90" font-size="16"><tspan fill="#64748b">$ </tspan><tspan fill="#7dd3fc">whoami</tspan></text>
+  </g>
+
+  <!-- Typed name -->
+  <g clip-path="url(#typeClip1)">
+    <text x="40" y="130" font-size="24" font-weight="700" fill="#f1f5f9">Abhishek Veerabhadra Bidare</text>
+  </g>
+  <rect x="450" y="108" width="3" height="28" fill="#7dd3fc" opacity="0">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" begin="typeAnim.end" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Prompt: cat profile.json -->
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="1.6s" fill="freeze"/>
+    <text x="40" y="168" font-size="15"><tspan fill="#64748b">$ </tspan><tspan fill="#7dd3fc">cat profile.json</tspan></text>
+  </g>
+
+  <!-- Info rows -->
+  <g opacity="0" transform="translate(-15,0)">
+    <animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="1.9s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" from="-15,0" to="0,0" dur="0.4s" begin="1.9s" fill="freeze"/>
+    <text x="40" y="200" font-size="15"><tspan fill="#38bdf8" font-weight="600">role:</tspan><tspan fill="#cbd5e1" dx="8">CSE Undergrad · Edge AI &amp; LLM Systems Researcher</tspan></text>
+  </g>
+
+  <g opacity="0" transform="translate(-15,0)">
+    <animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="2.05s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" from="-15,0" to="0,0" dur="0.4s" begin="2.05s" fill="freeze"/>
+    <text x="40" y="232" font-size="15"><tspan fill="#38bdf8" font-weight="600">education:</tspan><tspan fill="#cbd5e1" dx="8">SGBIT, Belagavi &#39;23&#8211;&#39;27 · CGPA 8.5/10</tspan></text>
+  </g>
+
+  <g opacity="0" transform="translate(-15,0)">
+    <animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="2.20s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" from="-15,0" to="0,0" dur="0.4s" begin="2.20s" fill="freeze"/>
+    <text x="40" y="264" font-size="15"><tspan fill="#38bdf8" font-weight="600">focus:</tspan><tspan fill="#cbd5e1" dx="8">Edge AI · Offline-First · Agentic AI · Autonomous Systems</tspan></text>
+  </g>
+
+  <g opacity="0" transform="translate(-15,0)">
+    <animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="2.35s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" from="-15,0" to="0,0" dur="0.4s" begin="2.35s" fill="freeze"/>
+    <text x="40" y="296" font-size="15"><tspan fill="#38bdf8" font-weight="600">publication:</tspan><tspan fill="#cbd5e1" dx="8">IEEE IRAI 2026 &#8212; first-author paper</tspan></text>
+  </g>
+
+  <g opacity="0" transform="translate(-15,0)">
+    <animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="2.50s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" from="-15,0" to="0,0" dur="0.4s" begin="2.50s" fill="freeze"/>
+    <text x="40" y="328" font-size="15"><tspan fill="#38bdf8" font-weight="600">seeking:</tspan><tspan fill="#cbd5e1" dx="8">Research Internships · MS Abroad, Fall 2027</tspan></text>
+  </g>
+
+  <g opacity="0" transform="translate(-15,0)">
+    <animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="2.65s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" from="-15,0" to="0,0" dur="0.4s" begin="2.65s" fill="freeze"/>
+    <text x="40" y="360" font-size="15"><tspan fill="#38bdf8" font-weight="600">location:</tspan><tspan fill="#cbd5e1" dx="8">Karnataka, India</tspan></text>
+  </g>
+
+  <!-- Tag pills -->
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="2.9s" fill="freeze"/>
+
+    <rect x="40" y="382" width="76" height="26" rx="13" fill="none" stroke="#38bdf8" stroke-width="1.2">
+      <animate attributeName="stroke-opacity" values="0.4;1;0.4" dur="2.4s" begin="2.9s" repeatCount="indefinite"/>
+    </rect>
+    <text x="78" y="399" text-anchor="middle" font-size="12.5" fill="#7dd3fc">Edge AI</text>
+
+    <rect x="128" y="382" width="106" height="26" rx="13" fill="none" stroke="#38bdf8" stroke-width="1.2">
+      <animate attributeName="stroke-opacity" values="0.4;1;0.4" dur="2.4s" begin="3.05s" repeatCount="indefinite"/>
+    </rect>
+    <text x="181" y="399" text-anchor="middle" font-size="12.5" fill="#7dd3fc">LLM Systems</text>
+
+    <rect x="246" y="382" width="140" height="26" rx="13" fill="none" stroke="#38bdf8" stroke-width="1.2">
+      <animate attributeName="stroke-opacity" values="0.4;1;0.4" dur="2.4s" begin="3.2s" repeatCount="indefinite"/>
+    </rect>
+    <text x="316" y="399" text-anchor="middle" font-size="12.5" fill="#7dd3fc">Computer Vision</text>
+
+    <rect x="398" y="382" width="88" height="26" rx="13" fill="none" stroke="#38bdf8" stroke-width="1.2">
+      <animate attributeName="stroke-opacity" values="0.4;1;0.4" dur="2.4s" begin="3.35s" repeatCount="indefinite"/>
+    </rect>
+    <text x="442" y="399" text-anchor="middle" font-size="12.5" fill="#7dd3fc">Robotics</text>
+  </g>
+
+  <!-- Bottom shimmer accent -->
+  <rect x="20" y="430" width="860" height="3" rx="1.5" fill="#1e293b"/>
+  <rect x="20" y="430" width="860" height="3" rx="1.5" fill="url(#shimmer)" opacity="0.9"/>
+</svg>
