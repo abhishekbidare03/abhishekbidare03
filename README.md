@@ -69,12 +69,7 @@
 
 - **Cause:** GPS-denied indoor environments make standard drone navigation unreliable.
 - **Solution:** Onboard visual SLAM paired with a Nav2-based navigation stack for real-time localization without GPS.
-
-### 🔬 OSCC Cytology Classifier
-`Python` `scikit-learn` `Cross-Validation`
-
-- **Cause:** Oral cancer cytology screening needs a lightweight, reliable tool that holds up across different clinical centers.
-- **Solution:** A calibrated, cross-center-validated classifier for oral exfoliative cytology, developed with a dental research collaborator.
+  
 
 ### 📄 Offline Industrial SLM — IEEE IRAI 2026
 `llama.cpp` `INT4 Phi-3 Mini` `ChromaDB` `Raspberry Pi 4`
